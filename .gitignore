@@ -1,0 +1,46 @@
+# ---- Environment & Secrets (NEVER commit!) ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ---- Python Virtual Environments & Caches ----
+backend/.venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+
+# ---- Node & Frontend Build Artifacts ----
+frontend/node_modules/
+node_modules/
+frontend/dist/
+dist/
+*.tsbuildinfo
+*.log
+
+# ---- Local Caches & Temp Files ----
+.cache/
+.tmp/
+
+# ---- Runtime Data (DB with user accounts/hashes, Qdrant, uploaded docs, generated emails/reports) ----
+data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# ---- Generated ML Artifacts ----
+backend/ml/artifacts/*.json
+backend/ml/artifacts/*.pkl
+backend/ml/artifacts/*.joblib
+
+# ---- OS / Editor Noise ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body {
+    background-color: #080c14;
+    color: #e2e8f0;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* Custom sleek dark scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0d1321;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
+/* Ticker tape marquee */
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 42s linear infinite;
+}
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Subtle glass card */
+.ss-card {
+  background: linear-gradient(180deg, rgba(17, 24, 39, 0.92) 0%, rgba(13, 19, 33, 0.95) 100%);
+  border: 1px solid rgba(30, 41, 59, 0.85);
+  border-radius: 12px;
+}
+
+.ss-card-hover:hover {
+  border-color: rgba(59, 130, 246, 0.45);
+}
+
+/* Printable research report styling */
+@media print {
+  body { background: #fff !important; color: #0f172a !important; }
+  .no-print { display: none !important; }
+}
